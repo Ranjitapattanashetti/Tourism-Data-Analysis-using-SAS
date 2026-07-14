@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-14T05:47:00Z",
+  "_captured_run_id": "r_50ba1eb8cb9b4977b0bab18f31eb7472",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "Wrote cleaned_tourism (33 rows, 5 columns).",
+    "Multi-output DATA step splits stream into: final_toursim NoCountryFound",
+    "Wrote final_toursim (30 rows, 6 columns).",
+    "FORMAT contIDs defined (7 ranges)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tourism_case_study",
+  "source_file": "Toursim_case_study.sas",
+  "source_blob_sha": "7b578295f00fb1d7b33d7cbe1117be7b40476c4a",
+  "source_commit": "8ff31a676ba6bb181b0294c77dcc598960f5ccad",
+  "notes": "Full tourism case study: cleans/transforms cr.tourism (drop year cols, Mn/Thousands scaling of Y2014 via INPUT, Category via SCAN/CAT), PROC FREQ + PROC MEANS, PROC SORT + merge with cr.country_info using IN= flags into final_toursim and NoCountryFound, PROC FORMAT contIDs for continent. Script byte-identical to upstream; the external SAS Studio 'cr' library is supplied by autoexec as inline DATALINES sampled from the repo's own TOURISM_DATA.csv (a few countries + a small country->continent lookup, one country omitted to exercise the NoCountryFound branch). Runs deterministically, status ok."
+}

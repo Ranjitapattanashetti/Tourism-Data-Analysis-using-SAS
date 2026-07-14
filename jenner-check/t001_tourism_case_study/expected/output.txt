@@ -1,0 +1,88 @@
+                                                   The FREQ Procedure
+
+                                                 Cumulative    Cumulative
+Country_Name           Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+AFGHANISTAN                    8     24.24            8        24.24
+ALBANIA                        8     24.24           16        48.48
+ALGERIA                        8     24.24           24        72.73
+AMERICAN SAMOA                 4     12.12           28        84.85
+ANDORRA                        2      6.06           30        90.91
+ANTIGUA AND BARBUDA            3      9.09           33       100.00
+
+                                              Cumulative    Cumulative
+Tourism_Type        Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+Inbound tourism            18     54.55           18        54.55
+Outbound tourism           15     45.45           33       100.00
+
+                                    Cumulative    Cumulative
+Series    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+IMF              19     73.08           19        73.08
+TF                3     11.54           22        84.62
+VF                4     15.38           26       100.00
+                                                   The FREQ Procedure
+
+                                                                          Cumulative    Cumulative
+Category                                        Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------------------------
+Arrivals                                                6     18.18            6        18.18
+Departures                                              6     18.18           12        36.36
+Passenger transport  -US$                               6     18.18           18        54.55
+Tourism expenditure in other countries  -US$            3      9.09           21        63.64
+Tourism expenditure in the country  -US$                5     15.15           26        78.79
+Travel  -US$                                            7     21.21           33       100.00
+                                                  The MEANS Procedure
+
+ Variable     Minimum           Maximum            Mean        N
+ ---------------------------------------------------------------
+ Y2014         21,600     1,849,000,000     379,984,331       26
+ ---------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Category                      6
+Series                        3
+Tourism_Type                  2
+continent                     4
+
+
+Category                                        Frequency
+----------------------------------------------------------
+Arrivals                                                5
+Departures                                              5
+Passenger transport  -US$                               6
+Tourism expenditure in other countries  -US$            3
+Tourism expenditure in the country  -US$                4
+Travel  -US$                                            7
+
+Series    Frequency
+--------------------
+IMF              18
+TF                2
+VF                4
+
+Tourism_Type        Frequency
+------------------------------
+Inbound tourism            16
+Outbound tourism           14
+
+continent    Frequency
+-----------------------
+3                   10
+4                    8
+5                    8
+6                    4
+                                                  The MEANS Procedure
+
+ Variable           Minimum                Maximum                  Mean        N
+ --------------------------------------------------------------------------------
+ Y2014        21600.0000000     1849000000.0000000     399222650.0000000       24
+ --------------------------------------------------------------------------------
+
+
